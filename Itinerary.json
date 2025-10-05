@@ -1,0 +1,48 @@
+{
+  "tripName": "Upcoming Travels",
+  "traveler": {
+    "name": "Aaron Boyd",
+    "contact": {
+      "email": "aaron.boyd@example.com",
+      "phone": "+1-123-456-7890"
+    }
+},
+  "destinations": [
+    {
+      "location": "Chicago, IL",
+      "transportation": {
+        "mode": "train",
+        "cost": 50
+      },
+      "arrivalDate": "10-03-2025",
+      "departureDate": "10-04-2025",
+      "activities": [
+        {
+          "title": "Hotel Check-In",
+          "time": "3:00 PM"
+        },
+        {
+          "title": "Richard's Birthday Dinner",
+          "time": "7:00 PM"
+        }
+      ]
+    }, 
+    {
+        "location": "Los Angeles, CA",
+       "transportation": {
+          "mode": "flight",
+          "cost": 450
+      },
+      "arrivalDate": "10-05-2025",
+      "departureDate": "10-10-2025",
+      "activities": [
+        {
+          "title": "Hollywood Sign Tour",
+          "time": "10:00 AM"
+        },
+        {
+          "title": "Beach Volleyball",
+          "time": "2:00 PM"
+        }
+      ]
+    },
